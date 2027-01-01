@@ -1,0 +1,16 @@
+\begin{tabular}{lcccccc}
+\toprule
+Variant & Attempts & Adv. & Stego & Recovered & Rec.\ fg & Rec.\ SSIM\\
+ & & weight & PSNR (dB) & PSNR (dB) & PSNR (dB) & \\
+\midrule
+Full model (3 seeds) & 2/4/1 & 0.025/0/0.05 & 32.75 $\pm$ 0.50 & 33.50 $\pm$ 1.11 & 31.81 $\pm$ 1.09 & 0.968 $\pm$ 0.005\\
+w/o Haar latent & $\times$$\times$$\times$$\times$ & 0$^{\dagger}$ & \multicolumn{4}{c}{\emph{did not learn (stego 85\,dB, rec.\ 15.3\,dB)}}\\
+w/o wavelet loss & $\times$\checkmark & 0.025 & 35.45 & 31.76 & 30.12 & 0.946\\
+w/o both wavelet parts & $\times$$\times$$\times$$\times$ & 0$^{\dagger}$ & \multicolumn{4}{c}{\emph{did not learn (stego 87\,dB, rec.\ 15.3\,dB)}}\\
+w/o orthogonal map & $\times$$\times$$\times$\checkmark & 0$^{\dagger}$ & 34.44 & 33.60 & 31.90 & 0.974\\
+Gaussian map (control) & $\times$$\times$$\times$\checkmark & 0$^{\dagger}$ & 33.50 & 33.35 & 31.68 & 0.967\\
+w/o adversarial loss & $\times$$\times$$\times$\checkmark & 0$^{\ddagger}$ & 33.01 & 34.30 & 32.63 & 0.975\\
+direct generation & $\times$\checkmark & 0.025 & 28.68 & 28.52 & 26.83 & 0.885\\
+w/o CBAM attention & $\times$$\times$$\times$$\times$ & 0$^{\dagger}$ & \multicolumn{4}{c}{\emph{did not learn (stego 78\,dB, rec.\ 15.3\,dB)}}\\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,71 @@
+covers=73 secrets=228  split cover/secret: train 51/159 val 7/22 test 15/47  -> train pairs/epoch 159, test pairs 47  device=cuda
+--- attempt 1/4: seed 0, adv_w 0.05, ste_warm 10, adv_warm 25
+ep   5 loss 2.3727  val PSNR stego 72.76  decoded 14.70  t=48s
+ep  10 loss 2.2946  val PSNR stego 87.01  decoded 14.87  t=95s
+ep  15 loss 2.3151  val PSNR stego 53.97  decoded 15.00  t=143s
+ep  20 loss 2.2617  val PSNR stego 70.48  decoded 14.99  t=190s
+!!! decoded PSNR 14.99 < 18.0 at epoch 20: training is stuck, restarting
+--- attempt 2/4: seed 1000, adv_w 0.025, ste_warm 10, adv_warm 25
+ep   5 loss 2.3634  val PSNR stego 79.33  decoded 13.46  t=238s
+ep  10 loss 2.3592  val PSNR stego 85.97  decoded 13.79  t=286s
+ep  15 loss 2.4334  val PSNR stego 51.37  decoded 14.31  t=334s
+ep  20 loss 2.3179  val PSNR stego 66.08  decoded 14.48  t=382s
+!!! decoded PSNR 14.48 < 18.0 at epoch 20: training is stuck, restarting
+--- attempt 3/4: seed 2000, adv_w 0.0125, ste_warm 33, adv_warm 50
+ep   5 loss 2.4447  val PSNR stego 46.17  decoded 14.83  t=430s
+ep  10 loss 2.2823  val PSNR stego 72.42  decoded 14.92  t=478s
+ep  15 loss 2.3517  val PSNR stego 84.29  decoded 14.93  t=526s
+ep  20 loss 2.3562  val PSNR stego 85.45  decoded 14.99  t=574s
+!!! decoded PSNR 14.99 < 18.0 at epoch 20: training is stuck, restarting
+--- attempt 4/4: seed 3000, adv_w 0.0, ste_warm 33, adv_warm 101
+ep   5 loss 2.4115  val PSNR stego 67.34  decoded 14.75  t=622s
+ep  10 loss 2.2886  val PSNR stego 73.59  decoded 14.91  t=670s
+ep  15 loss 2.2299  val PSNR stego 84.64  decoded 14.94  t=718s
+ep  20 loss 2.2230  val PSNR stego 85.14  decoded 14.99  t=766s
+ep  25 loss 2.3748  val PSNR stego 86.07  decoded 14.96  t=814s
+ep  30 loss 2.1734  val PSNR stego 87.34  decoded 14.94  t=861s
+ep  35 loss 2.1856  val PSNR stego 55.77  decoded 15.00  t=909s
+ep  40 loss 2.2406  val PSNR stego 53.44  decoded 14.98  t=957s
+ep  45 loss 2.3248  val PSNR stego 60.09  decoded 14.97  t=1005s
+ep  50 loss 2.2330  val PSNR stego 57.52  decoded 14.96  t=1052s
+ep  55 loss 2.2564  val PSNR stego 59.78  decoded 15.00  t=1100s
+ep  60 loss 2.2432  val PSNR stego 61.74  decoded 14.98  t=1148s
+ep  65 loss 2.1751  val PSNR stego 61.89  decoded 14.97  t=1196s
+ep  70 loss 2.2752  val PSNR stego 73.19  decoded 14.99  t=1244s
+ep  75 loss 2.2232  val PSNR stego 55.06  decoded 14.99  t=1292s
+ep  80 loss 2.1923  val PSNR stego 61.57  decoded 14.98  t=1339s
+ep  85 loss 2.1473  val PSNR stego 57.17  decoded 14.99  t=1387s
+ep  90 loss 2.1710  val PSNR stego 57.20  decoded 14.98  t=1435s
+ep  95 loss 2.1792  val PSNR stego 57.18  decoded 14.98  t=1483s
+ep 100 loss 2.2256  val PSNR stego 57.01  decoded 14.98  t=1530s
+{
+ "test": {
+  "psnr_st": [
+   85.37565612792969,
+   0.7831957340240479
+  ],
+  "psnr_de": [
+   15.307490348815918,
+   2.721781015396118
+  ],
+  "ssim_st": [
+   1.0,
+   9.300583769800141e-08
+  ],
+  "ssim_de": [
+   0.2491583377122879,
+   0.09629548341035843
+  ]
+ },
+ "steg": {
+  "acc": 0.5,
+  "auc": 0.5142598460842009,
+  "pe": 0.45744680851063824
+ },
+ "eff": {
+  "params": 1056855,
+  "gflops": 7.610489856,
+  "latency_ms": 18.007991000104084,
+  "peak_mem_mb": 88.5146484375
+ }
+}

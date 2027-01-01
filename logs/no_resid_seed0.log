@@ -1,0 +1,59 @@
+covers=73 secrets=228  split cover/secret: train 51/159 val 7/22 test 15/47  -> train pairs/epoch 159, test pairs 47  device=cuda
+--- attempt 1/4: seed 0, adv_w 0.05, ste_warm 10, adv_warm 25
+ep   5 loss 3.8684  val PSNR stego 23.50  decoded 14.92  t=49s
+ep  10 loss 3.0528  val PSNR stego 27.32  decoded 14.92  t=98s
+ep  15 loss 2.8858  val PSNR stego 27.35  decoded 14.95  t=147s
+ep  20 loss 2.8043  val PSNR stego 27.32  decoded 14.98  t=196s
+!!! decoded PSNR 14.98 < 18.0 at epoch 20: training is stuck, restarting
+--- attempt 2/4: seed 1000, adv_w 0.025, ste_warm 10, adv_warm 25
+ep   5 loss 4.3756  val PSNR stego 14.87  decoded 17.65  t=245s
+ep  10 loss 3.1044  val PSNR stego 17.92  decoded 17.56  t=294s
+ep  15 loss 2.4383  val PSNR stego 19.27  decoded 18.53  t=343s
+ep  20 loss 2.0231  val PSNR stego 22.39  decoded 19.91  t=392s
+ep  25 loss 1.8508  val PSNR stego 22.66  decoded 18.57  t=442s
+ep  30 loss 1.5835  val PSNR stego 24.85  decoded 17.53  t=493s
+ep  35 loss 1.2073  val PSNR stego 24.95  decoded 24.41  t=545s
+ep  40 loss 0.9995  val PSNR stego 24.73  decoded 25.70  t=597s
+ep  45 loss 0.9400  val PSNR stego 26.91  decoded 24.74  t=649s
+ep  50 loss 0.9224  val PSNR stego 27.01  decoded 27.31  t=700s
+ep  55 loss 0.9127  val PSNR stego 28.18  decoded 26.43  t=752s
+ep  60 loss 0.8854  val PSNR stego 27.38  decoded 24.76  t=804s
+ep  65 loss 0.7830  val PSNR stego 27.91  decoded 26.91  t=856s
+ep  70 loss 0.8441  val PSNR stego 28.17  decoded 28.38  t=907s
+ep  75 loss 0.8047  val PSNR stego 27.95  decoded 29.16  t=959s
+ep  80 loss 0.7706  val PSNR stego 28.40  decoded 28.96  t=1011s
+ep  85 loss 0.7517  val PSNR stego 27.49  decoded 29.60  t=1063s
+ep  90 loss 0.7592  val PSNR stego 27.65  decoded 29.40  t=1115s
+ep  95 loss 0.7314  val PSNR stego 27.50  decoded 29.86  t=1166s
+ep 100 loss 0.7582  val PSNR stego 27.64  decoded 29.64  t=1218s
+{
+ "test": {
+  "psnr_st": [
+   28.684995651245117,
+   1.233626127243042
+  ],
+  "psnr_de": [
+   28.518260955810547,
+   2.304861307144165
+  ],
+  "ssim_st": [
+   0.9184352159500122,
+   0.033042266964912415
+  ],
+  "ssim_de": [
+   0.8851508498191833,
+   0.062309324741363525
+  ]
+ },
+ "steg": {
+  "acc": 1.0,
+  "auc": 1.0,
+  "pe": 0.0
+ },
+ "eff": {
+  "params": 1058151,
+  "gflops": 7.6533504,
+  "latency_ms": 18.19132750006247,
+  "peak_mem_mb": 88.22216796875
+ }
+}

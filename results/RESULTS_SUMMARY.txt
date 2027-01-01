@@ -1,0 +1,25 @@
+QIWSN results summary (test set; detector columns come from the independent steganalyser)
+run            seed   n stegoPSNR  decPSNR stegoSSIM decSSIM detACC   AUC   P_E bestEp tries   min    params
+------------------------------------------------------------------------------------------------------------
+b32               0  47     86.17    15.26    1.0000  0.2571   0.50  0.48  0.46     15     4  39.4   4201367
+b64               0  47    100.00    15.32    1.0000  0.2563   0.50  0.49  0.47     30     4  76.1  16758263
+b8                0  47    100.00    15.39    1.0000  0.2506   0.50  0.50  0.47     25     4  21.3    270607
+ddh               0  47     31.48    31.81    0.8956  0.9145   1.00  1.00  0.00     90     1  11.8  33340423
+full              0  47     33.33    33.55    0.9304  0.9723   1.00  1.00  0.00    100     2  19.9   1058151
+full              1  47     32.49    32.37    0.9201  0.9621   1.00  1.00  0.00     85     4  25.7   1058151
+full              2  47     32.43    34.59    0.9193  0.9706   1.00  1.00  0.00     95     1  16.7   1058151
+gauss_quantum     0  47     33.50    33.35    0.9292  0.9672   1.00  1.00  0.00    100     4  26.1   1058151
+no_adv            0  47     33.01    34.30    0.9220  0.9749   1.00  1.00  0.00    100     4  23.8   1058151
+no_attn           0  47     78.28    15.25    0.9976  0.2478   0.62  0.67  0.35     30     4  22.7   1047863
+no_quantum        0  47     34.44    33.60    0.9398  0.9739   1.00  1.00  0.00    100     4  25.5   1057718
+no_resid          0  47     28.68    28.52    0.9184  0.8852   1.00  1.00  0.00     80     2  20.3   1058151
+no_wavelet        0  47     87.29    15.28    1.0000  0.2457   0.50  0.51  0.46     25     4  25.5   1056855
+no_wlat           0  47     85.38    15.31    1.0000  0.2492   0.50  0.51  0.46     20     4  25.5   1056855
+no_wloss          0  47     35.45    31.76    0.9504  0.9464   1.00  1.00  0.00     95     2  19.8   1058151
+robust            0  47     51.73    15.31    0.9968  0.2547   0.86  0.99  0.03     70     4  26.1   1058151
+
+Checks:
+  runs finished: 16/16  (all present)
+  runs with decoded PSNR < 20 dB (did not learn to hide/reveal): b32/0, b64/0, b8/0, no_attn/0, no_wavelet/0, no_wlat/0, robust/0
+  runs that needed a restart (report this in the paper): b32/0 (4 tries), b64/0 (4 tries), b8/0 (4 tries), full/0 (2 tries), full/1 (4 tries), gauss_quantum/0 (4 tries), no_adv/0 (4 tries), no_attn/0 (4 tries), no_quantum/0 (4 tries), no_resid/0 (2 tries), no_wavelet/0 (4 tries), no_wlat/0 (4 tries), no_wloss/0 (2 tries), robust/0 (4 tries)
+  runs that fell back to NO adversary: gauss_quantum/0, no_adv/0, b64/0, no_wlat/0, no_quantum/0, robust/0, b8/0, no_attn/0, b32/0, full/1, no_wavelet/0

@@ -1,0 +1,53 @@
+covers=73 secrets=228  split cover/secret: train 51/159 val 7/22 test 15/47  -> train pairs/epoch 159, test pairs 47  device=cuda
+--- attempt 1/4: seed 2, adv_w 0.05, ste_warm 10, adv_warm 25
+ep   5 loss 2.4018  val PSNR stego 73.10  decoded 14.97  t=48s
+ep  10 loss 2.3498  val PSNR stego 84.51  decoded 15.06  t=96s
+ep  15 loss 2.1215  val PSNR stego 32.82  decoded 16.18  t=144s
+ep  20 loss 0.9479  val PSNR stego 30.19  decoded 18.76  t=192s
+ep  25 loss 0.5874  val PSNR stego 31.25  decoded 24.74  t=240s
+ep  30 loss 0.5023  val PSNR stego 30.63  decoded 24.65  t=291s
+ep  35 loss 0.4265  val PSNR stego 31.69  decoded 25.11  t=342s
+ep  40 loss 0.3817  val PSNR stego 31.10  decoded 27.66  t=392s
+ep  45 loss 0.3482  val PSNR stego 31.66  decoded 26.19  t=443s
+ep  50 loss 0.3406  val PSNR stego 31.55  decoded 30.57  t=493s
+ep  55 loss 0.3179  val PSNR stego 31.59  decoded 28.88  t=544s
+ep  60 loss 0.2985  val PSNR stego 31.68  decoded 30.47  t=595s
+ep  65 loss 0.2982  val PSNR stego 32.32  decoded 31.73  t=645s
+ep  70 loss 0.2869  val PSNR stego 31.88  decoded 33.34  t=696s
+ep  75 loss 0.2675  val PSNR stego 31.95  decoded 33.32  t=746s
+ep  80 loss 0.2659  val PSNR stego 32.12  decoded 34.43  t=797s
+ep  85 loss 0.2696  val PSNR stego 32.08  decoded 33.78  t=848s
+ep  90 loss 0.2542  val PSNR stego 32.18  decoded 34.27  t=898s
+ep  95 loss 0.2506  val PSNR stego 32.18  decoded 34.67  t=949s
+ep 100 loss 0.2674  val PSNR stego 31.97  decoded 34.16  t=999s
+{
+ "test": {
+  "psnr_st": [
+   32.42731857299805,
+   1.016568899154663
+  ],
+  "psnr_de": [
+   34.59497833251953,
+   2.070805549621582
+  ],
+  "ssim_st": [
+   0.9192740321159363,
+   0.03939720243215561
+  ],
+  "ssim_de": [
+   0.9705619812011719,
+   0.012829447165131569
+  ]
+ },
+ "steg": {
+  "acc": 1.0,
+  "auc": 1.0,
+  "pe": 0.0
+ },
+ "eff": {
+  "params": 1058151,
+  "gflops": 7.6533504,
+  "latency_ms": 19.0902485001061,
+  "peak_mem_mb": 88.22216796875
+ }
+}

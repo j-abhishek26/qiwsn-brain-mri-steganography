@@ -1,0 +1,12 @@
+\begin{tabular}{lccccccc}
+\toprule
+Model & Params & GFLOPs & Latency & Peak mem. & Stego PSNR & Recovered PSNR & Recovered SSIM\\
+ & (M) & & (ms) & (MB) & (dB) & (dB) & \\
+\midrule
+QIWSN, $b{=}8$ & 0.27 & 1.97 & 17.2 & 69 & \multicolumn{3}{c}{\emph{did not learn (4 attempts)}}\\
+QIWSN, $b{=}16$ (default) & 1.06 & 7.65 & 18.1 & 88 & 32.75 $\pm$ 0.50 & 33.50 $\pm$ 1.11 & 0.968 $\pm$ 0.005\\
+QIWSN, $b{=}32$ & 4.20 & 30.28 & 26.9 & 151 & \multicolumn{3}{c}{\emph{did not learn (4 attempts)}}\\
+QIWSN, $b{=}64$ & 16.76 & 120.57 & 65.8 & 379 & \multicolumn{3}{c}{\emph{did not learn (4 attempts)}}\\
+DDH-style baseline & 33.34 & 5.65 & 4.8 & 573 & 31.48 & 31.81 & 0.915\\
+\bottomrule
+\end{tabular}

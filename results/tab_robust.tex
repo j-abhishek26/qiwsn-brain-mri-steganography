@@ -1,0 +1,20 @@
+\begin{tabular}{lcccc}
+\toprule
+Distortion of the stego image & PSNR (dB) & $\Delta$ vs.\ clean (dB) & SSIM & NCC\\
+\midrule
+None (clean) & 33.50 $\pm$ 1.11 & 0.00 & 0.968 $\pm$ 0.005 & 0.997 $\pm$ 0.001\\
+\midrule
+JPEG, quality 95 & 14.92 $\pm$ 2.07 & $-$18.58 & 0.246 $\pm$ 0.064 & 0.834 $\pm$ 0.064\\
+JPEG, quality 90 & 14.50 $\pm$ 1.55 & $-$19.00 & 0.223 $\pm$ 0.033 & 0.821 $\pm$ 0.049\\
+JPEG, quality 75 & 13.99 $\pm$ 0.81 & $-$19.51 & 0.204 $\pm$ 0.007 & 0.802 $\pm$ 0.024\\
+JPEG, quality 50 & 13.96 $\pm$ 0.76 & $-$19.54 & 0.202 $\pm$ 0.006 & 0.801 $\pm$ 0.023\\
+Gaussian noise, $\sigma{=}1$ & 32.85 $\pm$ 0.99 & $-$0.65 & 0.963 $\pm$ 0.006 & 0.997 $\pm$ 0.001\\
+Gaussian noise, $\sigma{=}2$ & 31.57 $\pm$ 0.84 & $-$1.93 & 0.949 $\pm$ 0.007 & 0.996 $\pm$ 0.001\\
+Gaussian noise, $\sigma{=}4$ & 28.58 $\pm$ 0.47 & $-$4.92 & 0.896 $\pm$ 0.012 & 0.992 $\pm$ 0.001\\
+Gaussian noise, $\sigma{=}8$ & 23.53 $\pm$ 0.38 & $-$9.97 & 0.727 $\pm$ 0.024 & 0.976 $\pm$ 0.002\\
+Gaussian blur, $\sigma{=}0.5$ & 22.36 $\pm$ 0.76 & $-$11.14 & 0.736 $\pm$ 0.085 & 0.973 $\pm$ 0.007\\
+Gaussian blur, $\sigma{=}1$ & 15.27 $\pm$ 1.75 & $-$18.23 & 0.275 $\pm$ 0.057 & 0.848 $\pm$ 0.056\\
+Down/up-size, 0.75 & 15.82 $\pm$ 2.39 & $-$17.68 & 0.314 $\pm$ 0.095 & 0.860 $\pm$ 0.066\\
+Down/up-size, 0.5 & 14.77 $\pm$ 1.69 & $-$18.73 & 0.235 $\pm$ 0.042 & 0.831 $\pm$ 0.056\\
+\bottomrule
+\end{tabular}
